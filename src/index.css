@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --brand-red: #E5322D;
+    --brand-red-hover: #C92420;
+    --ink-primary: #33333B;
+    --ink-secondary: #6E6E78;
+    --surface-canvas: #F5F5FA;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: var(--ink-primary);
+    background-color: var(--surface-canvas);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.ilovepdf-hero-bg {
+  background-color: #F5F5FA;
+  background-image:
+    radial-gradient(ellipse 60% 420px at 14% 8%, rgba(229, 50, 45, 0.055) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 420px at 88% 12%, rgba(229, 50, 45, 0.045) 0%, transparent 72%),
+    radial-gradient(circle at 50% 0%, #FFFFFF 0%, rgba(255, 255, 255, 0.4) 55%, transparent 80%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
